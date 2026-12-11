@@ -1,0 +1,6 @@
+{
+  "name": "muapi",
+  "version": "0.1.0",
+  "description": "60 Muapi media-generation skills (image, video, audio, social, design) from SamurAIGPT/muapi-skills (MIT). Needs MUAPI_API_KEY and access to api.muapi.ai.",
+  "license": "MIT"
+}

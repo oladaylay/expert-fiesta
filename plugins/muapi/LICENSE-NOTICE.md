@@ -1,0 +1,1 @@
+Skills derived from https://github.com/SamurAIGPT/muapi-skills @ 1dd7527 (MIT, (c) 2026). Excluded: muapi-chat-agents, selfie-with-celebrities. SKILL.md script paths rewritten to ${CLAUDE_PLUGIN_ROOT}/muapi/.
