@@ -1,0 +1,11 @@
+{
+  "name": "ola-skills",
+  "owner": { "name": "oladaylay" },
+  "plugins": [
+    {
+      "name": "muapi",
+      "source": "./plugins/muapi",
+      "description": "60 Muapi media-generation skills (image, video, audio, social, design). Needs MUAPI_API_KEY."
+    }
+  ]
+}
