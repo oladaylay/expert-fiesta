@@ -45,10 +45,15 @@ Then visit `http://localhost:8000`.
 
 ## Going live (GitHub Pages)
 
-1. Merge this branch into `main`.
+The site is live at **www.chowrep.com**, fronted by GitHub Pages. If it ever needs to be set up again:
+
+1. Merge changes into `main`.
 2. In the repo on GitHub: **Settings → Pages → Build and deployment → Source** → select **GitHub Actions**.
-3. Push to `main` (or re-run the "Deploy static site to GitHub Pages" workflow) — the site will be published at
-   `https://<your-github-username>.github.io/expert-fiesta/`.
+3. Push to `main` (or re-run the "Deploy static site to GitHub Pages" workflow).
+4. Under **Settings → Pages → Custom domain**, set `www.chowrep.com` (this repo's `CNAME` file already carries it) and enable **Enforce HTTPS** once DNS has propagated.
+5. At the domain registrar (Namecheap), add a `CNAME` record: host `www` → value `oladaylay.github.io`.
+
+Without the custom domain, the site is reachable at `https://oladaylay.github.io/expert-fiesta/`.
 
 ## Getting Chow Republic onto Google Maps
 
