@@ -65,6 +65,10 @@ Google Maps listings come from a **Google Business Profile**, not from web hosti
 4. Verify via the method Google offers (usually phone or postcard).
 5. Once verified, add the website link, hours, photos, and a short description matching the site content.
 
+## SEO
+
+`index.html` and `shop.html` carry canonical URLs, Open Graph/Twitter Card tags, and a robots-indexable `<meta name="robots">`; `checkout.html` is set `noindex` since it's a transactional page with no unique content. The homepage includes a `LocalBusiness` JSON-LD block (no physical address, per the service-area setup above) for search engines and Google's Knowledge Panel. `robots.txt` and `sitemap.xml` live at the repo root. Update the `og:title`/`og:description` pairs and `sitemap.xml` if pages are added or renamed.
+
 ## Content notes
 
 Contact details (phone, email, Instagram) are live. Product catalog (`products.js`) has real Chow Republic products and pricing — update prices there as they change. 11 of the 23 active products have real photos (`images/products/`); the rest still use emoji placeholders until photos are supplied. The 29 items not invoiced since 2025 are included with their last-quoted prices — confirm before relying on them.
