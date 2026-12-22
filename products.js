@@ -181,11 +181,10 @@ const PRODUCTS = [
     name: "10kg Turkey Bag",
     category: "Bulk Packs",
     price: 100000,
-    unit: "per 10kg box",
+    unit: "per 10kg bag",
     image: "📦",
     photo: "images/products/bulk-10kg-fresh-turkey.jpg",
-    photoPosition: "center 44%",
-    description: "Ten-kilo box of fresh turkey blankets."
+    description: "Ten-kilo bag of fresh turkey blankets."
   },
   {
     id: "platter-20pc-chicken",
@@ -225,7 +224,7 @@ const PRODUCTS = [
     unit: "per platter",
     image: "🍽️",
     photo: "images/products/platter-fried-plantain-yam-potatoes.jpg",
-    description: "Platter of fried plantain, a side for grills."
+    description: "Individual platters of fried plantain, yam or potatoes, a side for grills. Tell us which one in the order notes at checkout."
   },
   {
     id: "bundle-smokey-goodness",
@@ -382,11 +381,10 @@ const PRODUCTS = [
     name: "5kg Turkey Bag",
     category: "Bulk Packs",
     price: 50000,
-    unit: "per 5kg box",
+    unit: "per 5kg bag",
     image: "🦃",
     photo: "images/products/bulk-5kg-fresh-turkey.jpg",
-    photoPosition: "center 56%",
-    description: "Five-kilo box of fresh turkey."
+    description: "Five-kilo bag of fresh turkey blankets."
   },
   {
     id: "fresh-turkey",
@@ -449,23 +447,14 @@ const PRODUCTS = [
     unit: "per platter",
     image: "🍽️",
     photo: "images/products/platter-20pc-grilled-corn.jpg",
+    photoPosition: "center 52%",
     description: "Platter of 20 pieces of grilled corn."
-  },
-  {
-    id: "platter-fried-sweet-potato",
-    name: "Fried Sweet Potato",
-    category: "Platters & Bundles",
-    price: 8000,
-    unit: "per platter",
-    image: "🍽️",
-    photo: "images/products/platter-fried-sweet-potato.jpg",
-    description: "Platter of fried sweet potato, a side for grills."
   },
   {
     id: "marinated-chicken-pack",
     name: "Marinated Chicken Pack",
     category: "Smoked & Grilled",
-    price: 3000,
+    price: 20000,
     unit: "per pack",
     image: "🔥",
     photo: "images/products/marinated-chicken-pack.jpg",
@@ -496,14 +485,14 @@ const PRODUCTS = [
   },
   {
     id: "eggs-family-pack",
-    name: "Eggs (Family Pack)",
+    name: "Crate of Eggs",
     category: "Eggs",
-    price: 2400,
-    unit: "per pack",
+    price: 6000,
+    unit: "per crate",
     image: "🥚",
-    photo: "images/products/eggs-family-pack.jpg",
-    photoPosition: "center 71%",
-    description: "Smaller family-size pack of eggs."
+    photo: "images/products/eggs-crate.jpg",
+    photoPosition: "center 44%",
+    description: "Full crate of eggs."
   },
   {
     id: "chicken-neck",
