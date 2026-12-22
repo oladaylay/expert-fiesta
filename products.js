@@ -493,16 +493,6 @@ const PRODUCTS = [
     description: "Extra-large eggs, sold by the crate."
   },
   {
-    id: "eggs-family-pack",
-    name: "Crate of Eggs",
-    category: "Eggs",
-    price: 6000,
-    unit: "per crate",
-    image: "🥚",
-    photo: "images/products/eggs-crate.jpg",
-    description: "Full crate of eggs."
-  },
-  {
     id: "chicken-neck",
     name: "Chicken Neck",
     category: "Fresh Poultry",
