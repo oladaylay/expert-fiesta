@@ -1,7 +1,12 @@
+function initialCategory() {
+  const wanted = new URLSearchParams(window.location.search).get("category");
+  return PRODUCT_CATEGORIES.includes(wanted) ? wanted : "All";
+}
+
 function renderCategoryTabs() {
   const wrap = document.getElementById("categoryTabs");
   wrap.innerHTML = PRODUCT_CATEGORIES.map((cat, i) =>
-    `<button class="tab${i === 0 ? " active" : ""}" data-category="${cat}">${cat}</button>`
+    `<button class="tab${cat === initialCategory() ? " active" : ""}" data-category="${cat}">${cat}</button>`
   ).join("");
 
   wrap.querySelectorAll(".tab").forEach(tab => {
@@ -83,5 +88,5 @@ function renderProducts(category) {
 
 document.addEventListener("DOMContentLoaded", () => {
   renderCategoryTabs();
-  renderProducts("All");
+  renderProducts(initialCategory());
 });

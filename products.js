@@ -184,7 +184,6 @@ const PRODUCTS = [
     unit: "per 10kg bag",
     image: "📦",
     photo: "images/products/bulk-10kg-fresh-turkey.jpg",
-    photoPosition: "center 52%",
     description: "Ten-kilo bag of fresh turkey blankets."
   },
   {
@@ -288,7 +287,6 @@ const PRODUCTS = [
     unit: "per 5kg box",
     image: "🐐",
     photo: "images/products/bulk-5kg-smoked-ram-box.jpg",
-    photoPosition: "center 54%",
     description: "Five-kilo box of smoked ram."
   },
   {
@@ -319,7 +317,6 @@ const PRODUCTS = [
     unit: "per pack",
     image: "🐐",
     photo: "images/products/fresh-ram-pack.jpg",
-    photoPosition: "center 46%",
     description: "Fresh ram meat, packed by the portion."
   },
   {
@@ -330,7 +327,6 @@ const PRODUCTS = [
     unit: "per kg",
     image: "🐐",
     photo: "images/products/fresh-pork.jpg",
-    photoPosition: "center 44%",
     inStock: false,
     description: "Fresh pork, sold by the kilo."
   },
@@ -342,7 +338,6 @@ const PRODUCTS = [
     unit: "per pack",
     image: "🐐",
     photo: "images/products/smoked-pork.jpg",
-    photoPosition: "center 54%",
     description: "Smoked pork, packed and ready to eat."
   },
   {
@@ -373,7 +368,6 @@ const PRODUCTS = [
     unit: "per kg",
     image: "🐟",
     photo: "images/products/fresh-catfish.jpg",
-    photoPosition: "center 54%",
     inStock: false,
     description: "Fresh catfish, sold by the kilo."
   },
@@ -415,7 +409,6 @@ const PRODUCTS = [
     unit: "per kg",
     image: "🦃",
     photo: "images/products/fresh-turkey.jpg",
-    photoPosition: "center 40%",
     description: "Fresh turkey, sold by the kilo."
   },
   {
@@ -426,7 +419,6 @@ const PRODUCTS = [
     unit: "per each",
     image: "🦃",
     photo: "images/products/turkey.jpg",
-    photoPosition: "center 40%",
     inStock: false,
     description: "One whole turkey."
   },
@@ -468,7 +460,6 @@ const PRODUCTS = [
     unit: "per platter",
     image: "🍽️",
     photo: "images/products/platter-20pc-grilled-corn.jpg",
-    photoPosition: "center 52%",
     description: "Platter of 20 pieces of grilled corn."
   },
   {
@@ -479,7 +470,6 @@ const PRODUCTS = [
     unit: "per pack",
     image: "🔥",
     photo: "images/products/marinated-chicken-pack.jpg",
-    photoPosition: "center 54%",
     description: "Marinated chicken, ready to grill."
   },
   {
@@ -490,7 +480,6 @@ const PRODUCTS = [
     unit: "per crate",
     image: "🥚",
     photo: "images/products/eggs-regular.jpg",
-    photoPosition: "center 42%",
     description: "Regular-size eggs, sold by the crate."
   },
   {
@@ -501,7 +490,6 @@ const PRODUCTS = [
     unit: "per crate",
     image: "🥚",
     photo: "images/products/eggs-xl.jpg",
-    photoPosition: "center 54%",
     description: "Extra-large eggs, sold by the crate."
   },
   {
@@ -512,7 +500,6 @@ const PRODUCTS = [
     unit: "per crate",
     image: "🥚",
     photo: "images/products/eggs-crate.jpg",
-    photoPosition: "center 44%",
     description: "Full crate of eggs."
   },
   {
@@ -523,7 +510,6 @@ const PRODUCTS = [
     unit: "per kg",
     image: "🐔",
     photo: "images/products/chicken-neck.jpg",
-    photoPosition: "center 52%",
     description: "Fresh chicken necks, sold by the kilo."
   },
   {
@@ -534,7 +520,6 @@ const PRODUCTS = [
     unit: "per kg",
     image: "🐔",
     photo: "images/products/chicken-liver.jpg",
-    photoPosition: "center 54%",
     description: "Fresh chicken liver, sold by the kilo."
   },
   {
@@ -545,7 +530,6 @@ const PRODUCTS = [
     unit: "per kg",
     image: "🐔",
     photo: "images/products/chicken-bone.jpg",
-    photoPosition: "center 54%",
     description: "Chicken bones for stock, sold by the kilo."
   }
 ];

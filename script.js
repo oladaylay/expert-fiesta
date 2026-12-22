@@ -1,3 +1,17 @@
+// Featured products (index.html) — names and prices come from products.js so they never go stale.
+const featured = document.getElementById('featuredGrid');
+if (featured) {
+  featured.innerHTML = [
+    'platter-20pc-chicken', 'smoked-chicken-pack', 'platter-mixed-bbq-combo', 'platter-20pc-turkey',
+    'bulk-10kg-fresh-turkey', 'fresh-goat-meat-pack', 'platter-fried-plantain', 'eggs-regular'
+  ].map(getProductById).filter(p => p && p.inStock !== false).map(p =>
+    `<a class="featured" href="shop.html?category=${encodeURIComponent(p.category)}">
+      <img src="${p.photo}" alt="${p.name}" loading="lazy">
+      <strong>${p.name}</strong>
+      <span>${formatNaira(p.price)}</span>
+    </a>`).join('');
+}
+
 // Contact form (index.html only) — opens a pre-filled email, no data is stored or sent anywhere.
 const form = document.getElementById('contactForm');
 if (form) {
