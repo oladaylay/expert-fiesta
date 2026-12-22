@@ -121,6 +121,7 @@ const PRODUCTS = [
     price: 29000,
     unit: "per 5kg box",
     image: "📦",
+    photo: "images/products/chicken-quarters.jpg",
     description: "Five-kilo box of fresh chicken quarters."
   },
   {
@@ -130,6 +131,8 @@ const PRODUCTS = [
     price: 29000,
     unit: "per 5kg box",
     image: "📦",
+    photo: "images/products/chicken-laps.jpg",
+    photoPosition: "center 78%",
     description: "Five-kilo box of fresh chicken laps."
   },
   {
@@ -139,6 +142,7 @@ const PRODUCTS = [
     price: 58000,
     unit: "per 10kg box",
     image: "📦",
+    photo: "images/products/chicken-quarters.jpg",
     description: "Ten-kilo box of fresh chicken quarters."
   },
   {
@@ -148,6 +152,8 @@ const PRODUCTS = [
     price: 58000,
     unit: "per 10kg box",
     image: "📦",
+    photo: "images/products/chicken-laps.jpg",
+    photoPosition: "center 78%",
     description: "Ten-kilo box of fresh chicken laps. Our best seller."
   },
   {
@@ -167,6 +173,7 @@ const PRODUCTS = [
     price: 88000,
     unit: "per 5kg box",
     image: "📦",
+    photo: "images/products/smoked-turkey-pack.jpg",
     description: "Five-kilo box of smoked turkey."
   },
   {
@@ -338,6 +345,7 @@ const PRODUCTS = [
     price: 52000,
     unit: "per 10kg box",
     image: "📦",
+    photo: "images/products/boneless-chicken-breast.jpg",
     description: "Ten-kilo box of boneless chicken breast."
   },
   {
@@ -347,6 +355,7 @@ const PRODUCTS = [
     price: 60000,
     unit: "per 10kg box",
     image: "📦",
+    photo: "images/products/chicken-gizzard.jpg",
     description: "Ten-kilo box of chicken gizzards."
   },
   {
