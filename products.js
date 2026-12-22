@@ -218,14 +218,34 @@ const PRODUCTS = [
     description: "Mixed BBQ combo platter: turkey, chicken, mackerel."
   },
   {
-    id: "platter-fried-plantain-yam-potatoes",
-    name: "Fried Plantain, Yam, Potatoes Platter",
+    id: "platter-fried-plantain",
+    name: "Fried Plantain Platter",
     category: "Platters & Bundles",
     price: 10000,
     unit: "per platter",
     image: "🍽️",
-    photo: "images/products/platter-fried-plantain-yam-potatoes.jpg",
-    description: "Individual platters of fried plantain, yam or potatoes, a side for grills. Tell us which one in the order notes at checkout."
+    photo: "images/products/platter-fried-plantain.jpg",
+    description: "Platter of fried plantain, a side for grills."
+  },
+  {
+    id: "platter-fried-yam",
+    name: "Fried Yam Platter",
+    category: "Platters & Bundles",
+    price: 10000,
+    unit: "per platter",
+    image: "🍽️",
+    photo: "images/products/platter-fried-yam.jpg",
+    description: "Platter of fried yam, a side for grills."
+  },
+  {
+    id: "platter-fried-potatoes",
+    name: "Fried Potatoes Platter",
+    category: "Platters & Bundles",
+    price: 10000,
+    unit: "per platter",
+    image: "🍽️",
+    photo: "images/products/platter-fried-potatoes.jpg",
+    description: "Platter of fried potatoes, a side for grills."
   },
   {
     id: "bundle-smokey-goodness",
@@ -466,7 +486,7 @@ const PRODUCTS = [
     id: "eggs-regular",
     name: "Eggs (Regular)",
     category: "Eggs",
-    price: 4200,
+    price: 6000,
     unit: "per crate",
     image: "🥚",
     photo: "images/products/eggs-regular.jpg",
@@ -477,7 +497,7 @@ const PRODUCTS = [
     id: "eggs-xl",
     name: "Eggs - XL",
     category: "Eggs",
-    price: 4500,
+    price: 8000,
     unit: "per crate",
     image: "🥚",
     photo: "images/products/eggs-xl.jpg",
