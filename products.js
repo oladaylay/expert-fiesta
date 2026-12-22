@@ -231,6 +231,7 @@ const PRODUCTS = [
     price: 60000,
     unit: "per bundle",
     image: "🍽️",
+    photo: "images/products/bundle-smokey-goodness.jpg",
     description: "Value bundle from the Smoky-Goodness range."
   },
 
