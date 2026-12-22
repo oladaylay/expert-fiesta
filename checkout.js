@@ -1,19 +1,35 @@
+// Flat delivery fees by area. Any area not listed here (including "Other") has no fixed
+// fee — the customer is directed to WhatsApp to arrange delivery and payment instead.
+const DELIVERY_FEES = {
+  "Lekki": 4500,
+  "Ikoyi": 5000,
+  "Victoria Island": 5000,
+  "Ajah": 4000,
+  "Ikota": 4000,
+  "Yaba": 6000,
+  "Surulere": 6000
+};
+
 function renderCart() {
   const lines = getCartLines();
   const emptyState = document.getElementById("emptyCart");
   const cartTable = document.getElementById("cartTable");
   const checkoutForm = document.getElementById("checkoutFormSection");
+  const deliverySummary = document.getElementById("deliverySummary");
 
   if (lines.length === 0) {
     emptyState.style.display = "block";
     cartTable.style.display = "none";
     checkoutForm.style.display = "none";
+    deliverySummary.style.display = "none";
+    document.getElementById("unsupportedAreaNote").style.display = "none";
     return;
   }
 
   emptyState.style.display = "none";
   cartTable.style.display = "table";
   checkoutForm.style.display = "grid";
+  deliverySummary.style.display = "block";
 
   const body = document.getElementById("cartBody");
   body.innerHTML = lines.map(line => `
@@ -65,6 +81,24 @@ function renderCart() {
   });
 
   document.getElementById("cartTotal").textContent = formatNaira(getCartTotal());
+  updateDeliverySummary();
+}
+
+function updateDeliverySummary() {
+  const area = document.getElementById("areaSelect").value;
+  const isUnsupported = area !== "" && !Object.prototype.hasOwnProperty.call(DELIVERY_FEES, area);
+  const fee = DELIVERY_FEES[area];
+  const subtotal = getCartTotal();
+
+  document.getElementById("unsupportedAreaNote").style.display = isUnsupported ? "block" : "none";
+  document.getElementById("deliveryFeeDisplay").textContent = fee !== undefined ? formatNaira(fee) : "—";
+  document.getElementById("grandTotalDisplay").textContent = formatNaira(subtotal + (fee || 0));
+
+  const payBtn = document.getElementById("payBtn");
+  if (isPaystackConfigured()) {
+    payBtn.disabled = isUnsupported;
+    payBtn.textContent = isUnsupported ? "Chat with us on WhatsApp instead" : "Pay with Paystack";
+  }
 }
 
 function showPaystackWarningIfNeeded() {
@@ -90,6 +124,8 @@ document.addEventListener("DOMContentLoaded", () => {
   renderCart();
   showPaystackWarningIfNeeded();
 
+  document.getElementById("areaSelect").addEventListener("change", updateDeliverySummary);
+
   const form = document.getElementById("checkoutForm");
   form.addEventListener("submit", (e) => {
     e.preventDefault();
@@ -107,10 +143,18 @@ document.addEventListener("DOMContentLoaded", () => {
     const phone = (data.get("phone") || "").toString().trim();
     const email = (data.get("email") || "").toString().trim();
     const address = (data.get("address") || "").toString().trim();
+    const area = (data.get("area") || "").toString().trim();
     const business = (data.get("business") || "").toString().trim();
     const notes = (data.get("notes") || "").toString().trim();
 
-    const total = getCartTotal();
+    if (!Object.prototype.hasOwnProperty.call(DELIVERY_FEES, area)) {
+      alert("We don't have a fixed delivery fee for \"" + area + "\" yet. Please chat with us on WhatsApp at +234 907 905 1194 to arrange delivery and payment for this order.");
+      return;
+    }
+
+    const deliveryFee = DELIVERY_FEES[area];
+    const subtotal = getCartTotal();
+    const total = subtotal + deliveryFee;
     const itemsSummary = lines
       .map(l => `${l.qty} x ${l.product.name} (${formatNaira(l.subtotal)})`)
       .join("; ");
@@ -126,6 +170,8 @@ document.addEventListener("DOMContentLoaded", () => {
           { display_name: "Customer Name", variable_name: "customer_name", value: name },
           { display_name: "Phone", variable_name: "phone", value: phone },
           { display_name: "Delivery Address", variable_name: "address", value: address },
+          { display_name: "Delivery Area", variable_name: "delivery_area", value: area },
+          { display_name: "Delivery Fee", variable_name: "delivery_fee", value: formatNaira(deliveryFee) },
           { display_name: "Business Name", variable_name: "business", value: business || "N/A" },
           { display_name: "Notes", variable_name: "notes", value: notes || "N/A" },
           { display_name: "Order Items", variable_name: "order_items", value: itemsSummary }

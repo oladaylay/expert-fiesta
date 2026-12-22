@@ -20,8 +20,9 @@ function productImageHtml(product) {
 }
 
 function productCard(product) {
+  const outOfStock = product.inStock === false;
   return `
-    <div class="product-card" data-id="${product.id}">
+    <div class="product-card${outOfStock ? " product-card-oos" : ""}" data-id="${product.id}">
       <div class="product-image">${productImageHtml(product)}</div>
       <div class="product-body">
         <span class="product-category">${product.category}</span>
@@ -32,12 +33,16 @@ function productCard(product) {
           <span class="unit">${product.unit}</span>
         </div>
         <div class="product-actions">
+          ${outOfStock ? `
+          <span class="out-of-stock-badge">Out of Stock</span>
+          ` : `
           <div class="qty-stepper">
             <button type="button" class="qty-btn" data-action="dec" aria-label="Decrease quantity">−</button>
             <input type="number" class="qty-input" value="1" min="1" inputmode="numeric">
             <button type="button" class="qty-btn" data-action="inc" aria-label="Increase quantity">+</button>
           </div>
           <button type="button" class="btn btn-primary add-btn">Add to Cart</button>
+          `}
         </div>
       </div>
     </div>`;
@@ -53,6 +58,7 @@ function renderProducts(category) {
   grid.querySelectorAll(".product-card").forEach(card => {
     const id = card.dataset.id;
     const input = card.querySelector(".qty-input");
+    if (!input) return; // out of stock — no interactive controls to wire up
 
     card.querySelector('[data-action="dec"]').addEventListener("click", () => {
       input.value = Math.max(1, (parseInt(input.value, 10) || 1) - 1);

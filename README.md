@@ -31,7 +31,11 @@ The site currently ships with a **placeholder** Paystack key, so checkout is int
 
 ## Editing the product catalog
 
-Edit the `PRODUCTS` array in `products.js` — each product needs `id`, `name`, `category`, `price` (₦, whole number), `unit`, `image` (emoji or swap for a real photo path), and `description`. Categories are derived automatically from whatever you use, so adding a new category is just a matter of tagging a product with it.
+Edit the `PRODUCTS` array in `products.js` — each product needs `id`, `name`, `category`, `price` (₦, whole number), `unit`, `image` (emoji or swap for a real photo path), and `description`. Categories are derived automatically from whatever you use, so adding a new category is just a matter of tagging a product with it. Add `inStock: false` to a product to show it on the shop page greyed out with an "Out of Stock" badge instead of an Add to Cart button — omit the field (or set `true`) for anything currently available.
+
+## Delivery fees
+
+`checkout.js` has a `DELIVERY_FEES` object mapping area name → flat fee in ₦. The checkout page's Delivery Area dropdown must list the same areas. Any area not in that object (including the "Other area" option) has no fixed fee — the customer is shown a banner and the Pay button is replaced with a prompt to contact WhatsApp (+234 907 905 1194) directly instead. Update both the dropdown in `checkout.html` and the `DELIVERY_FEES` map in `checkout.js` together when adding or repricing an area.
 
 ## Local preview
 
