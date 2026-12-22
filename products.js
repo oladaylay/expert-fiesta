@@ -157,6 +157,7 @@ const PRODUCTS = [
     price: 40000,
     unit: "per 5kg box",
     image: "📦",
+    photo: "images/products/smoked-chicken-pack.jpg",
     description: "Five-kilo box of smoked chicken for events and stocking up."
   },
   {
@@ -232,6 +233,7 @@ const PRODUCTS = [
     price: 8250,
     unit: "per pack",
     image: "🐐",
+    photo: "images/products/smoked-goat-meat-pack.jpg",
     description: "Smoked goat meat, packed and ready to eat."
   },
   {
@@ -259,6 +261,7 @@ const PRODUCTS = [
     price: 32000,
     unit: "per 5kg box",
     image: "🐐",
+    photo: "images/products/smoked-goat-meat-pack.jpg",
     description: "Five-kilo box of smoked goat meat."
   },
   {
@@ -305,6 +308,7 @@ const PRODUCTS = [
     price: 6000,
     unit: "per pack",
     image: "🐟",
+    photo: "images/products/smoked-catfish-pack.jpg",
     description: "Smoked catfish, packed and ready to eat."
   },
   {
@@ -314,6 +318,7 @@ const PRODUCTS = [
     price: 29000,
     unit: "per 5kg box",
     image: "🐟",
+    photo: "images/products/smoked-catfish-pack.jpg",
     description: "Five-kilo box of smoked catfish."
   },
   {
