@@ -184,6 +184,7 @@ const PRODUCTS = [
     unit: "per 10kg bag",
     image: "📦",
     photo: "images/products/bulk-10kg-fresh-turkey.jpg",
+    photoPosition: "center 52%",
     description: "Ten-kilo bag of fresh turkey blankets."
   },
   {
@@ -394,7 +395,7 @@ const PRODUCTS = [
     unit: "per kg",
     image: "🦃",
     photo: "images/products/fresh-turkey.jpg",
-    photoPosition: "center 44%",
+    photoPosition: "center 40%",
     description: "Fresh turkey, sold by the kilo."
   },
   {
