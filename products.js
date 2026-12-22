@@ -407,6 +407,7 @@ const PRODUCTS = [
     price: 20000,
     unit: "per platter",
     image: "🍽️",
+    photo: "images/products/platter-20pc-fish-bbq.jpg",
     description: "Platter of 20 pieces of grilled fish BBQ."
   },
   {
@@ -416,6 +417,7 @@ const PRODUCTS = [
     price: 45000,
     unit: "per platter",
     image: "🍽️",
+    photo: "images/products/platter-20pc-bbq-chicken-drumstick-thigh.jpg",
     description: "Platter of 20 pieces of BBQ chicken drumstick and thigh."
   },
   {
@@ -425,6 +427,7 @@ const PRODUCTS = [
     price: 10000,
     unit: "per platter",
     image: "🍽️",
+    photo: "images/products/platter-20pc-grilled-corn.jpg",
     description: "Platter of 20 pieces of grilled corn."
   },
   {
@@ -434,16 +437,8 @@ const PRODUCTS = [
     price: 8000,
     unit: "per platter",
     image: "🍽️",
+    photo: "images/products/platter-fried-sweet-potato.jpg",
     description: "Platter of fried sweet potato, a side for grills."
-  },
-  {
-    id: "bundle-mega-xmas-gift-box",
-    name: "Mega Xmas Gift Box",
-    category: "Platters & Bundles",
-    price: 25000,
-    unit: "per box",
-    image: "🍽️",
-    description: "Mega gift box bundle for the Christmas season."
   },
   {
     id: "marinated-chicken-pack",
