@@ -70,17 +70,33 @@
 
   <section class="hero">
     <div class="container hero-inner">
-      <p class="eyebrow">Protein Value-Add Distribution &amp; Retail</p>
-      <h1>Quality protein,<br>from your kitchen to your business.</h1>
-      <p class="hero-sub">Chow Republic Ltd sources, processes and distributes value-added protein products — fresh and smoked chicken, turkey, fish and more. Order a single kilo for home, or a full box for your restaurant, shop or event. No minimum order.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="shop.html">Shop Now</a>
-        <a class="btn btn-ghost" href="#contact">Request Bulk Pricing</a>
+      <div class="hero-copy">
+        <p class="eyebrow">Smoked, grilled &amp; fresh &middot; Delivered to you</p>
+        <h1>Smoky, juicy protein, delivered to your door.</h1>
+        <p class="hero-sub">Chicken, turkey, fish and more, for home, restaurants, shops and events. Order one kilo or a full bag. No minimum order.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="shop.html">Shop Now</a>
+          <a class="btn btn-ghost" href="#contact">Request Bulk Pricing</a>
+        </div>
+      </div>
+      <div class="hero-photos">
+        <a href="shop.html?category=Platters%20%26%20Bundles"><img src="images/products/platter-20pc-bbq-chicken-drumstick-thigh.jpg" alt="Tray of BBQ chicken drumsticks and thighs" fetchpriority="high"><span>BBQ platters</span></a>
+        <a href="shop.html?category=Smoked%20%26%20Grilled"><img src="images/products/smoked-chicken-pack.jpg" alt="Chicken wings on the smoker"><span>Off the smoker</span></a>
+        <a href="shop.html?category=Fish"><img src="images/products/platter-20pc-fish-bbq.jpg" alt="Tray of grilled fish"><span>Grilled fish</span></a>
       </div>
     </div>
   </section>
 
-  <section class="section" id="about">
+  <section class="section section-alt" id="featured">
+    <div class="container">
+      <p class="eyebrow center">Ready To Order</p>
+      <h2 class="center">What will you have?</h2>
+      <div class="featured-grid" id="featuredGrid"></div>
+      <p class="products-note"><a href="shop.html">See the full shop</a></p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
     <div class="container about-grid">
       <div>
         <p class="eyebrow">About Us</p>
@@ -105,31 +121,31 @@
     </div>
   </section>
 
-  <section class="section section-alt" id="products">
+  <section class="section" id="products">
     <div class="container">
       <p class="eyebrow center">What We Distribute</p>
       <h2 class="center">Value-added protein, for your kitchen or your business</h2>
       <div class="card-grid">
-        <div class="card">
-          <div class="card-icon">🐔</div>
+        <a class="card" href="shop.html?category=Fresh%20Poultry">
+          <img src="images/products/chicken-wings.jpg" alt="Fresh chicken wings" loading="lazy">
           <h3>Fresh Poultry</h3>
           <p>Chicken laps, quarters, breast, wings, gizzard and whole chicken — sold fresh by the kilo.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">🔥</div>
+        </a>
+        <a class="card" href="shop.html?category=Smoked%20%26%20Grilled">
+          <img src="images/products/platter-mixed-bbq-combo.jpg" alt="Mixed BBQ platter" loading="lazy">
           <h3>Smoked &amp; Grilled</h3>
           <p>Ready-to-eat smoked chicken, turkey and mackerel, plus grilled BBQ platters for sharing.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">🦃</div>
+        </a>
+        <a class="card" href="shop.html?category=Turkey">
+          <img src="images/products/smoked-mackerel-pack.jpg" alt="Smoked mackerel" loading="lazy">
           <h3>Turkey &amp; Fish</h3>
           <p>Smoked turkey and smoked mackerel packs, fresh or in bulk boxes.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon">📦</div>
+        </a>
+        <a class="card" href="shop.html?category=Bulk%20Packs">
+          <img src="images/products/platter-20pc-chicken.jpg" alt="Grilled chicken platter" loading="lazy">
           <h3>Bulk Packs &amp; Platters</h3>
           <p>5kg and 10kg boxes for stocking up, plus platters and bundles built for events.</p>
-        </div>
+        </a>
       </div>
       <p class="products-note">Ready to order? <a href="shop.html">Browse the full shop</a> — or <a href="#contact">contact us</a> for large custom orders.</p>
     </div>
