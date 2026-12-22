@@ -61,12 +61,29 @@
         <tbody id="cartBody"></tbody>
         <tfoot>
           <tr>
-            <td colspan="2" class="cart-total-label">Total</td>
+            <td colspan="2" class="cart-total-label">Subtotal</td>
             <td id="cartTotal" class="cart-total-value">₦0</td>
             <td></td>
           </tr>
         </tfoot>
       </table>
+
+      <div id="deliverySummary" class="delivery-summary" style="display:none">
+        <div class="delivery-summary-row">
+          <span>Delivery Fee</span>
+          <span id="deliveryFeeDisplay">—</span>
+        </div>
+        <div class="delivery-summary-row delivery-summary-grand">
+          <span>Grand Total</span>
+          <span id="grandTotalDisplay">₦0</span>
+        </div>
+      </div>
+
+      <div id="unsupportedAreaNote" class="warning-banner" style="display:none">
+        We don't have a fixed delivery fee for this area yet. Please chat with us on WhatsApp at
+        <a href="https://wa.me/2349079051194" target="_blank" rel="noopener noreferrer">+234 907 905 1194</a>
+        to arrange delivery and payment for this order.
+      </div>
 
       <div id="checkoutFormSection" class="checkout-grid">
         <form id="checkoutForm" class="contact-form">
@@ -86,6 +103,20 @@
           <label>
             Delivery Address
             <textarea name="address" rows="3" required></textarea>
+          </label>
+          <label>
+            Delivery Area
+            <select name="area" id="areaSelect" required>
+              <option value="" disabled selected>Select your area</option>
+              <option value="Lekki">Lekki</option>
+              <option value="Ikoyi">Ikoyi</option>
+              <option value="Victoria Island">Victoria Island</option>
+              <option value="Ajah">Ajah</option>
+              <option value="Ikota">Ikota</option>
+              <option value="Yaba">Yaba</option>
+              <option value="Surulere">Surulere</option>
+              <option value="Other">Other area</option>
+            </select>
           </label>
           <label>
             Business Name (optional)

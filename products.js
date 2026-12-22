@@ -134,7 +134,7 @@ const PRODUCTS = [
   },
   {
     id: "bulk-10kg-chicken-quarters",
-    name: "10kg Chicken Quarters",
+    name: "10kg Chicken Quarters Bag",
     category: "Bulk Packs",
     price: 58000,
     unit: "per 10kg box",
@@ -143,7 +143,7 @@ const PRODUCTS = [
   },
   {
     id: "bulk-10kg-chicken-laps",
-    name: "10kg Chicken Laps",
+    name: "10kg Chicken Laps Bag",
     category: "Bulk Packs",
     price: 58000,
     unit: "per 10kg box",
@@ -170,7 +170,7 @@ const PRODUCTS = [
   },
   {
     id: "bulk-10kg-fresh-turkey",
-    name: "10kg Fresh Turkey",
+    name: "10kg Turkey Bag",
     category: "Bulk Packs",
     price: 100000,
     unit: "per 10kg box",
@@ -286,6 +286,7 @@ const PRODUCTS = [
     price: 2500,
     unit: "per kg",
     image: "🐐",
+    inStock: false,
     description: "Fresh pork, sold by the kilo."
   },
   {
@@ -322,6 +323,7 @@ const PRODUCTS = [
     price: 1500,
     unit: "per kg",
     image: "🐟",
+    inStock: false,
     description: "Fresh catfish, sold by the kilo."
   },
   {
@@ -335,18 +337,18 @@ const PRODUCTS = [
   },
   {
     id: "bulk-10kg-chicken-gizzards",
-    name: "10kg Chicken Gizzards",
+    name: "10kg Chicken Gizzard Bag",
     category: "Bulk Packs",
-    price: 5500,
+    price: 60000,
     unit: "per 10kg box",
     image: "📦",
     description: "Ten-kilo box of chicken gizzards."
   },
   {
     id: "bulk-5kg-fresh-turkey",
-    name: "5kg Fresh Turkey",
-    category: "Turkey",
-    price: 25000,
+    name: "5kg Turkey Bag",
+    category: "Bulk Packs",
+    price: 50000,
     unit: "per 5kg box",
     image: "🦃",
     description: "Five-kilo box of fresh turkey."
@@ -355,18 +357,19 @@ const PRODUCTS = [
     id: "fresh-turkey",
     name: "Fresh Turkey",
     category: "Turkey",
-    price: 4000,
+    price: 10000,
     unit: "per kg",
     image: "🦃",
     description: "Fresh turkey, sold by the kilo."
   },
   {
     id: "turkey",
-    name: "Turkey",
+    name: "Whole Turkey",
     category: "Turkey",
     price: 9000,
     unit: "per each",
     image: "🦃",
+    inStock: false,
     description: "One whole turkey."
   },
   {
@@ -389,9 +392,9 @@ const PRODUCTS = [
   },
   {
     id: "platter-20pc-bbq-chicken-drumstick-thigh",
-    name: "20-Piece BBQ Chicken Drumstick/Thigh",
+    name: "20-Piece BBQ Drumsticks/Thighs",
     category: "Platters & Bundles",
-    price: 15000,
+    price: 45000,
     unit: "per platter",
     image: "🍽️",
     description: "Platter of 20 pieces of BBQ chicken drumstick and thigh."

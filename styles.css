@@ -360,6 +360,19 @@ h1 {
 .product-price .price { font-family: 'Poppins', sans-serif; font-weight: 700; color: var(--navy); font-size: 1.1rem; }
 .product-price .unit { font-size: 0.8rem; color: var(--muted); }
 .product-actions { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+.product-card-oos .product-image { opacity: 0.55; filter: grayscale(40%); }
+.product-card-oos h3, .product-card-oos .product-price { opacity: 0.6; }
+.out-of-stock-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #fbe9e7;
+  color: #c0392b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
 
 .qty-stepper {
   display: flex;
@@ -447,6 +460,19 @@ h1 {
 .remove-btn:hover { color: #c0392b; }
 .cart-total-label { text-align: right; font-weight: 700; color: var(--navy); border-bottom: none; }
 .cart-total-value { font-weight: 800; color: var(--navy); font-size: 1.15rem; border-bottom: none; }
+
+.delivery-summary {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.delivery-summary-row { display: flex; justify-content: space-between; font-size: 0.92rem; color: var(--muted); }
+.delivery-summary-grand { font-weight: 800; color: var(--navy); font-size: 1.1rem; padding-top: 6px; border-top: 1px solid var(--border); }
 
 .checkout-grid {
   display: grid;
