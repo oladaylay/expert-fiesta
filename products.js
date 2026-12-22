@@ -192,6 +192,7 @@ const PRODUCTS = [
     price: 45000,
     unit: "per platter",
     image: "🍽️",
+    photo: "images/products/platter-20pc-chicken.jpg",
     description: "Platter of 20 pieces of grilled chicken ready-to-eat, made for sharing."
   },
   {
@@ -201,6 +202,7 @@ const PRODUCTS = [
     price: 50000,
     unit: "per platter",
     image: "🍽️",
+    photo: "images/products/platter-bbq-gizzards.jpg",
     description: "20 grilled chicken gizzards, on skewers, ready-to-eat, served as a platter."
   },
   {
@@ -210,6 +212,7 @@ const PRODUCTS = [
     price: 65000,
     unit: "per platter",
     image: "🍽️",
+    photo: "images/products/platter-mixed-bbq-combo.jpg",
     description: "Mixed BBQ combo platter: turkey, chicken, mackerel."
   },
   {
@@ -393,6 +396,7 @@ const PRODUCTS = [
     price: 20000,
     unit: "per platter",
     image: "🍽️",
+    photo: "images/products/platter-20pc-turkey.jpg",
     description: "Platter of 20 pieces of grilled turkey, made for sharing."
   },
   {
