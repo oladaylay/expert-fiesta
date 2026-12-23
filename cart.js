@@ -56,14 +56,14 @@ function getCartLines() {
   return getCart()
     .map(item => {
       const product = getProductById(item.id);
-      if (!product) return null;
+      if (!product || product.inStock === false) return null;
       return { product, qty: item.qty, subtotal: product.price * item.qty };
     })
     .filter(Boolean);
 }
 
 function getCartCount() {
-  return getCart().reduce((sum, item) => sum + item.qty, 0);
+  return getCartLines().reduce((sum, line) => sum + line.qty, 0);
 }
 
 function getCartTotal() {
