@@ -5,7 +5,7 @@ if (featured) {
     'platter-20pc-chicken', 'smoked-chicken-pack', 'platter-mixed-bbq-combo', 'platter-20pc-turkey',
     'bulk-10kg-fresh-turkey', 'fresh-goat-meat-pack', 'platter-fried-plantain', 'eggs-regular', 'smoked-catfish-pack'
   ].map(getProductById).filter(p => p && p.inStock !== false).slice(0, 8).map(p =>
-    `<a class="featured" href="shop.html?category=${encodeURIComponent(p.category)}">
+    `<a class="featured" href="products/${p.id}.html">
       <img src="${p.photo}" alt="${p.name}" loading="lazy">
       <strong>${p.name}</strong>
       <span>${formatNaira(p.price)}</span>

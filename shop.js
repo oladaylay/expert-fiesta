@@ -1,22 +1,6 @@
-function initialCategory() {
-  const wanted = new URLSearchParams(window.location.search).get("category");
-  return PRODUCT_CATEGORIES.includes(wanted) ? wanted : "All";
-}
-
-function renderCategoryTabs() {
-  const wrap = document.getElementById("categoryTabs");
-  wrap.innerHTML = PRODUCT_CATEGORIES.map((cat, i) =>
-    `<button class="tab${cat === initialCategory() ? " active" : ""}" data-category="${cat}">${cat}</button>`
-  ).join("");
-
-  wrap.querySelectorAll(".tab").forEach(tab => {
-    tab.addEventListener("click", () => {
-      wrap.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
-      tab.classList.add("active");
-      renderProducts(tab.dataset.category);
-    });
-  });
-}
+// Product cards. build.js uses these to write the shop, category and product pages;
+// in the browser this file only wires up the quantity and Add to Cart buttons.
+const categorySlug = category => category.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-");
 
 function productImageHtml(product) {
   if (!product.photo) return product.image;
@@ -28,10 +12,10 @@ function productCard(product) {
   const outOfStock = product.inStock === false;
   return `
     <div class="product-card${outOfStock ? " product-card-oos" : ""}" data-id="${product.id}">
-      <div class="product-image">${productImageHtml(product)}</div>
+      <a class="product-image" href="/products/${product.id}.html">${productImageHtml(product)}</a>
       <div class="product-body">
         <span class="product-category">${product.category}</span>
-        <h3>${product.name}</h3>
+        <h3><a href="/products/${product.id}.html">${product.name}</a></h3>
         <p class="product-desc">${product.description}</p>
         <div class="product-price">
           <span class="price">${formatNaira(product.price)}</span>
@@ -53,14 +37,8 @@ function productCard(product) {
     </div>`;
 }
 
-function renderProducts(category) {
-  const grid = document.getElementById("productGrid");
-  const list = category && category !== "All"
-    ? PRODUCTS.filter(p => p.category === category)
-    : PRODUCTS;
-  grid.innerHTML = list.map(productCard).join("");
-
-  grid.querySelectorAll(".product-card").forEach(card => {
+function wireProductCards() {
+  document.querySelectorAll(".product-card").forEach(card => {
     const id = card.dataset.id;
     const input = card.querySelector(".qty-input");
     if (!input) return; // out of stock — no interactive controls to wire up
@@ -87,6 +65,10 @@ function renderProducts(category) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  renderCategoryTabs();
-  renderProducts(initialCategory());
+  // Old shop.html?category=Fish links now have their own page.
+  const wanted = new URLSearchParams(window.location.search).get("category");
+  if (wanted !== "All" && PRODUCT_CATEGORIES.includes(wanted)) {
+    window.location.replace(`/shop/${categorySlug(wanted)}.html`);
+  }
+  wireProductCards();
 });
