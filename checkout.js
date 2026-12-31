@@ -46,7 +46,7 @@ function renderCart() {
       <td>
         <div class="qty-stepper qty-stepper-sm">
           <button type="button" class="qty-btn" data-action="dec" aria-label="Decrease quantity">−</button>
-          <input type="number" class="qty-input" value="${line.qty}" min="1" inputmode="numeric">
+          <input type="number" class="qty-input" aria-label="Quantity of ${line.product.name}" value="${line.qty}" min="1" inputmode="numeric">
           <button type="button" class="qty-btn" data-action="inc" aria-label="Increase quantity">+</button>
         </div>
       </td>

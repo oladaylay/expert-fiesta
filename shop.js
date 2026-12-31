@@ -43,7 +43,7 @@ function productCard(product) {
           ` : `
           <div class="qty-stepper">
             <button type="button" class="qty-btn" data-action="dec" aria-label="Decrease quantity">−</button>
-            <input type="number" class="qty-input" value="1" min="1" inputmode="numeric">
+            <input type="number" class="qty-input" aria-label="Quantity of ${product.name}" value="1" min="1" inputmode="numeric">
             <button type="button" class="qty-btn" data-action="inc" aria-label="Increase quantity">+</button>
           </div>
           <button type="button" class="btn btn-primary add-btn">Add to Cart</button>
