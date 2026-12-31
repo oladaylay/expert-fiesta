@@ -5,6 +5,7 @@ Marketing + e-commerce website for Chow Republic Ltd, a protein value-add distri
 ## Structure
 
 - `index.html` — homepage (about, product teaser, why-us, coverage, contact)
+- `build.js` — runs on every deploy and writes a page for each category and product (plus the sitemap) into `_site/`. Preview locally: `node build.js && python3 -m http.server -d _site`
 - `shop.html` — product catalog with category filters and "Add to Cart"
 - `checkout.html` — cart review, delivery details form, and Paystack payment
 - `products.js` — **product data** (name, price, unit, category, description) — edit this to change what's for sale
