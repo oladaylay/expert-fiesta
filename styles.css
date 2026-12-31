@@ -233,6 +233,7 @@ a.card:hover { border-color: var(--amber); }
 .feature p { font-size: 0.92rem; }
 
 .coverage-inner { max-width: 720px; }
+.coverage-inner a { color: var(--green-dark); font-weight: 600; text-decoration: underline; }
 
 .contact-grid {
   display: grid;
@@ -293,6 +294,8 @@ a.card:hover { border-color: var(--amber); }
   gap: 12px;
   font-size: 0.88rem;
 }
+.site-footer p { color: inherit; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .footer-links a:hover { color: var(--amber); }
 
